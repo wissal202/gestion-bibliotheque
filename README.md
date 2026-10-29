@@ -18,4 +18,9 @@ Prérequis : Python 3.9 ou supérieur.
  - bouchra KHARKHOUCHE
 ## Exécution
 python -m bibliotheque.main
+<<<<<<< HEAD
 >>>>>>> 2b33cf1 (docs: ajoute la section exécution)
+=======
+## Fonctionnalités
+- Ajout et recherche de livres
+>>>>>>> d3f8b00 (docs: ajoute la liste des fonctionnalités)
