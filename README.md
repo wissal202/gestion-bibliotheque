@@ -2,6 +2,7 @@
 Projet fil rouge du module d'ingénierie logicielle.
 Application Python permettant de gérer un catalogue de livres.
 ## Auteurs
+<<<<<<< HEAD
 - Nafha KARMAS
 - Bouchra KHARKHOUCHE
 ## Exécution
@@ -13,3 +14,8 @@ python -m bibliotheque.main
 Prérequis : Python 3.9 ou supérieur.
  
 
+=======
+ - bouchra KHARKHOUCHE
+## Exécution
+python -m bibliotheque.main
+>>>>>>> 2b33cf1 (docs: ajoute la section exécution)
