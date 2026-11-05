@@ -16,5 +16,5 @@ class Livre:
         self.disponible = True
 
     def __str__(self):
-        marque = "+" if self.disponible else "-"
-        return f"[{marque}] {self.titre} - {self.auteur}"
+        statut = "disponible" if self.disponible else "emprunté"
+        return f"{self.titre} par {self.auteur} (ISBN {self.isbn}) - {statut}"
