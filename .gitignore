@@ -23,4 +23,8 @@ Thumbs.db
 *.log
 # Fichiers de configuration locale (secrets)
 .env
+<<<<<<< HEAD
 catalogue.json
+=======
+catalogue.json
+>>>>>>> 012fab3 (chore: ignore le fichier catalogue JSON)
